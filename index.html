@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Cleciane Oliveira Silva" />
+  <title>Game Arcade</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>What would you like to play?</h1>
+
+    <div class="btnrow" id="gameButtons">
+      <button onclick="guessingGame();">Guessing Game</button>
+      <button onclick="consultOracle();">Consult the Oracle</button>
+      <button onclick="bnh();">Bear, Ninja, Hunter</button>
+    </div>
+
+    <section id="farewell" class="hidden" aria-live="polite">
+      <p id="farewellMsg"></p>
+      <button onclick="location.reload()">Play Again From Start</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
